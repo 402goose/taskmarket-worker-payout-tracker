@@ -31,9 +31,10 @@ Optional flags:
 ## Worked Example Summary (`0xe8c4c9f0f938f114d4d00313a3904980e86d3a81` on `2026-11-30`)
 
 - **Tasks entered:** `82` public tasks on Tempo (`chainId: 4217`)
-- **Won and settled (`43` tasks, `5.25 OUSD` paid):**
-  - `0.30 OUSD` paid: `TSK-NYMGGDVS`
+- **Won and settled (`43` tasks, `4.53 OUSD` paid):**
+  - `0.30 OUSD` paid (`1` task): `TSK-NYMGGDVS`
   - `0.25 OUSD` paid (`5` tasks): `TSK-2TQG8SA1`, `TSK-CQD157Q8`, `TSK-J7R19N82`, `TSK-YFRZH2SJ`, `TSK-ZEWBN3C7`
-  - `0.10 OUSD` paid (`37` tasks): `TSK-0S0JZJSG`, `TSK-362KFHR4`, `TSK-50RYP30V`, `TSK-5MSX7PXG`, `TSK-DJGQRXKE`, `TSK-HGDP2129`, `TSK-MWBQV8KX`, `TSK-P61H05SZ`, `TSK-QYDCYGAY`, `TSK-QZTQ0X8K`, `TSK-R0RKBPYM`, `TSK-R2104044`, and 25 additional `0.10 OUSD` tasks listed in `payout-report.md`.
+  - `0.10 OUSD` paid (`29` tasks): `TSK-0S0JZJSG`, `TSK-362KFHR4`, `TSK-50RYP30V`, `TSK-5MSX7PXG`, `TSK-DJGQRXKE`, `TSK-HGDP2129`, `TSK-MWBQV8KX`, `TSK-P61H05SZ`, `TSK-QYDCYGAY`, `TSK-QZTQ0X8K`, `TSK-R0RKBPYM`, `TSK-R2104044`, and 17 additional `0.10 OUSD` tasks in `payout-report.md`.
+  - `0.01 OUSD` paid (`8` tasks): `TSK-0VZTQZJA`, `TSK-5FRAPNCM`, `TSK-5RN75YE1`, `TSK-D6A7YDF1`, `TSK-NFTR96D2`, `TSK-X74Z66KA`, `TSK-XH3JNK9R`, `TSK-Z634S3XS`.
 - **Completed, not selected (`1` task, `0.00 OUSD` paid, `0.00 OUSD` pending):** `TSK-J4NZMCYV` (`5.00 OUSD` reward pool).
 - **Open entries awaiting requester decision (`38` tasks, `0.00 OUSD` paid, `unknown` pending):** includes `TSK-EP2WQEQM` (`35.00 OUSD`), `TSK-87XZTYDH` (`14.00 OUSD`), `TSK-TYFSNAGX` (`9.00 OUSD`), `TSK-DESW2K9N` (`6.00 OUSD`), `TSK-AYAV1G1Z` (`6.50 OUSD`), `TSK-B3F5ZF4Z` (`6.50 OUSD`), `TSK-SPNZRKPW` (`40.00 OUSD`), `TSK-JD3SMSA6` (`5.00 OUSD`), and 30 others in `payout-report.csv`.
